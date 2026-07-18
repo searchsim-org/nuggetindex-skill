@@ -1,0 +1,12 @@
+{
+  "name": "nuggetindex",
+  "description": "Time-aware, conflict-aware fact governance for RAG: audit retrieved passages for stale/contested facts, maintain a governed fact ledger, escalate to the nuggetindex package at scale.",
+  "version": "0.1.0",
+  "author": {
+    "name": "searchsim-org"
+  },
+  "homepage": "https://github.com/searchsim-org/nuggetindex-skill",
+  "repository": "https://github.com/searchsim-org/nuggetindex-skill",
+  "license": "MIT",
+  "keywords": ["rag", "fact-governance", "temporal-ir", "retrieval", "nuggetindex"]
+}

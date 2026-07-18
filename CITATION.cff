@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+title: nuggetindex-skill
+message: >
+  If you use this skill or the NuggetIndex method, please cite the
+  SIGIR 2026 paper below.
+type: software
+authors:
+  - given-names: Saber
+    family-names: Zerhoudi
+    email: szerhoudi@acm.org
+    orcid: "https://orcid.org/0000-0003-2259-0462"
+  - given-names: Michael
+    family-names: Granitzer
+    orcid: "https://orcid.org/0000-0003-3566-5507"
+  - given-names: Jelena
+    family-names: Mitrović
+    orcid: "https://orcid.org/0000-0003-3220-8749"
+license: MIT
+repository-code: "https://github.com/searchsim-org/nuggetindex-skill"
+url: "https://github.com/searchsim-org/nuggetindex-skill"
+abstract: >
+  An Agent Skill (Claude Code / Codex / cross-agent) that teaches coding
+  agents the NuggetIndex method: time-aware, conflict-aware fact
+  governance for RAG — in-context audits, governed fact ledgers, and
+  escalation to the nuggetindex Python package at corpus scale.
+keywords:
+  - agent-skills
+  - claude-skills
+  - rag
+  - temporal-ir
+  - fact-maintenance
+preferred-citation:
+  type: conference-paper
+  title: "NuggetIndex: Governed Atomic Retrieval for Maintainable RAG"
+  authors:
+    - given-names: Saber
+      family-names: Zerhoudi
+      email: szerhoudi@acm.org
+    - given-names: Michael
+      family-names: Granitzer
+    - given-names: Jelena
+      family-names: Mitrović
+  collection-title: >
+    Proceedings of the 49th International ACM SIGIR Conference on
+    Research and Development in Information Retrieval (SIGIR '26)
+  publisher:
+    name: ACM
+  year: 2026
+  start: 2286
+  end: 2296
+  doi: "10.1145/3805712.3809687"
+  url: "https://dl.acm.org/doi/10.1145/3805712.3809687"

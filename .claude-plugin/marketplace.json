@@ -1,0 +1,14 @@
+{
+  "name": "nuggetindex-skill",
+  "owner": {
+    "name": "searchsim-org",
+    "url": "https://github.com/searchsim-org"
+  },
+  "plugins": [
+    {
+      "name": "nuggetindex",
+      "source": "./",
+      "description": "Time-aware, conflict-aware fact governance for RAG agents (NuggetIndex, SIGIR '26)."
+    }
+  ]
+}
