@@ -5,11 +5,9 @@ Pydantic model — a hand-maintained ledger imports into a real nuggetindex stor
 
 ## Record schema
 
-(Illustrative record — always compute the real `id` with the recipe in the table below.)
-
 ```json
 {
-  "id": "f0e5a2b4c8d11a37",
+  "id": "008934b4a5be08d3",
   "kind": "semantic_fact",
   "fact": {
     "subject": "Apple",
